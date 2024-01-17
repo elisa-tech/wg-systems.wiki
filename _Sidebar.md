@@ -1,8 +1,10 @@
-# Meetings
+# TOC
+
+## Meetings
 
 _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Template:-Month-dd,-yyyy-%E2%80%90-16:00-UTC)_
 
-## 2024 minutes
+### 2024 minutes
 
 * [January 22, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-15,-2024-%E2%80%90-16:00-UTC)
 * [January 15, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-15,-2024-%E2%80%90-16:00-UTC)
@@ -15,8 +17,7 @@ _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Templ
 
 </details>
 
-***
 
-# FAQ
+## FAQ
 
 (still empty)
