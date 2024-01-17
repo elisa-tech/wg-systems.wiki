@@ -17,7 +17,7 @@ Meeting minutes from January 2024 onwards are captured in this wiki (see sidebar
 Previous minutes until end of 2023 are captured in a [google doc](https://docs.google.com/document/d/1hHYmTFUG5EypyG-t9RWu1ToBUgEDso42x5fhtdjM_bQ)
 
 
-### Meeting recordings
+### Recordings
 
 No recordings of working group meetings are permitted. 
 Special provisions may be arranged for recording in advance with explicit consent of the participants.
