@@ -1,1 +1,1 @@
-[Home](/elisa-tech/wg-systems/wiki) | 
+[Home](/elisa-tech/wg-systems/wiki) | [WG Meetings](https://github.com/elisa-tech/wg-systems/wiki/_Sidebar/_edit#meetings)
