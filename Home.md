@@ -1,4 +1,4 @@
-Welcome to the Systems WG wiki!
+# Welcome to the Systems WG wiki!
 
 This wiki provides general information about the ELISA Systems WG.
 
@@ -6,7 +6,11 @@ This wiki provides general information about the ELISA Systems WG.
 
 ## Meetings
 
-Meetings and discussions are handled via the [mailing list](https://lists.elisa.tech/g/systems).
+### Minutes
+
+Meetings and discussions are announced via the [mailing list](https://lists.elisa.tech/g/systems).
+
+
 
 Meeting minutes from January 2024 onwards are captured in this wiki (see sidebar on the right -->)
 
