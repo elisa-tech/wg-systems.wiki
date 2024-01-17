@@ -1,12 +1,14 @@
-# Meeting minutes
+# Meetings
+
+## 2024 minutes
 
 * [January 15, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-15,-2024-%E2%80%90-16:00-UTC)
 * [January 08, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-08,-2024-%E2%80%90-16:00-UTC)
 
 <details>
-<summary>2023 minutes</summary>
+<summary>2023 and earlier minutes</summary>
 
-[google doc link](https://docs.google.com/document/d/1hHYmTFUG5EypyG-t9RWu1ToBUgEDso42x5fhtdjM_bQ)
+* [google doc link](https://docs.google.com/document/d/1hHYmTFUG5EypyG-t9RWu1ToBUgEDso42x5fhtdjM_bQ)
 
 </details>
 
