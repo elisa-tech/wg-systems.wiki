@@ -8,7 +8,7 @@ This wiki provides general information about the ELISA Systems WG.
 
 Meetings and discussions are handled via the [mailing list](https://lists.elisa.tech/g/systems).
 
-Meeting minutes from January 2024 onwards are captured in this wiki
+Meeting minutes from January 2024 onwards are captured in this wiki 
 
 Previous minutes until end of 2023 are captured in a [google doc](https://docs.google.com/document/d/1hHYmTFUG5EypyG-t9RWu1ToBUgEDso42x5fhtdjM_bQ)
 
