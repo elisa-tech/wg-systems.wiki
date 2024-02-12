@@ -12,7 +12,7 @@
 * Stewart Hildebrand
 * Kate Stewart
 
-** Attended recently **
+**Attended recently:**
 
 * Olivier Charrier
 * Walt Miner
