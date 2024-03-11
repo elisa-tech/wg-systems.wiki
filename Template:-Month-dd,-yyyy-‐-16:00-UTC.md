@@ -14,12 +14,28 @@ Page title: <Month dd, yyyy ‐ 16:00 UTC>
 
 **Host:**
 
-* ...
+* Philipp Ahmann
 
 **Participants:**
 
 * ...
+
+** Regrets:**
+
 * ...
+
+**Attended Recently**
+
+* Alfred Strauch
+* Steven Carbno
+* Guy Lunardi
+* Nicole Pappler
+* Andreas Bartelt
+* Thomas Mittelstädt
+* Stewart Hildebrand
+* Kate Stewart
+* Olivier Charrier
+* Walt Miner
 
 ## Topics & Notes:
 
