@@ -10,7 +10,7 @@ The topic is triggered by different threads from within ELISA project discussion
 - June workshop wrap up slide 3 ["Formalize the development/integration process of how the kernel community operates
 also for end user integration as a standard"](Formalize the development/integration process of how the kernel community operates
 also for end user integration as a standard)
-- ...
+- Touched this point also in a process spread sheet already in 2020
 
 # Involved Tools/Infrastructure
 
