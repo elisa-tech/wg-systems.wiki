@@ -6,7 +6,7 @@ _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Templ
 
 ### 2024 minutes
 * [Aug 26, 2024](https://github.com/elisa-tech/wg-systems/wiki/Aug-26,-2024-%E2%80%90-15:00-UTC)
-* [Aug 12, 2024](https://github.com/elisa-tech/wg-systems/wiki/Aug-14,-2024-%E2%80%90-15:00-UTC)
+* [Aug 12, 2024](https://github.com/elisa-tech/wg-systems/wiki/Aug-12,-2024-%E2%80%90-15:00-UTC)
 * [Aug 05, 2024](https://github.com/elisa-tech/wg-systems/wiki/Aug-05,-2024-%E2%80%90-15:00-UTC)
 * [Jul 08, 2024](https://github.com/elisa-tech/wg-systems/wiki/Jul-08,-2024-%E2%80%90-15:00-UTC)
 * [Jul 01, 2024](https://github.com/elisa-tech/wg-systems/wiki/Jul-01,-2024-%E2%80%90-15:00-UTC)
