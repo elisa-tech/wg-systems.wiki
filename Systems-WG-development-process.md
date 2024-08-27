@@ -2,6 +2,9 @@
 
 ⚠ `This page is a draft page and will be transferred from wiki to main repo for full review and proper documentation.`
 
+Further work is processed in the the wg-systems repo under Documentation. The work starts with PR #16
+https://github.com/elisa-tech/wg-systems/pull/16
+
 # Motivation
 
 The page describes the process, tools and artifacts needed, created and involved in the creation of an example system in a process regulated environment like Aerospace, Medical or Automotive. It should illustrate how deliveries from the different ELISA working groups can be integrated into an example system and what is needed to create an example system. This should serve as a blueprint for others. 
