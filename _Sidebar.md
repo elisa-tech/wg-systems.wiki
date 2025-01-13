@@ -5,6 +5,7 @@
 _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Template:-Month-dd,-yyyy-%E2%80%90-16:00-UTC)_
 
 ### 2024 minutes
+* [Jan 13, 2025](https://github.com/elisa-tech/wg-systems/wiki/Jan-13,-2025-%E2%80%90-16:00-UTC)
 * [Dec 16, 2024](https://github.com/elisa-tech/wg-systems/wiki/Dec-16,-2024-%E2%80%90-16:00-UTC)
 * [Dec 02, 2024 - Eclipse SDV](https://github.com/elisa-tech/wg-systems/wiki/Dec-02,-2024-%E2%80%90-16:00-UTC)
 * [Nov 25, 2024](https://github.com/elisa-tech/wg-systems/wiki/Nov-25,-2024-%E2%80%90-16:00-UTC)
