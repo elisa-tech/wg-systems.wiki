@@ -4,9 +4,16 @@
 
 _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Template:-Month-dd,-yyyy-%E2%80%90-16:00-UTC)_
 
-### 2024 minutes
+### 2025 minutes
+
 * [Jan 20, 2025](https://github.com/elisa-tech/wg-systems/wiki/Jan-20,-2025-%E2%80%90-16:00-UTC)
 * [Jan 13, 2025](https://github.com/elisa-tech/wg-systems/wiki/Jan-13,-2025-%E2%80%90-16:00-UTC)
+
+### earlier minutes
+
+<details>
+  <summary>2024 meetings</summary>
+
 * [Dec 16, 2024](https://github.com/elisa-tech/wg-systems/wiki/Dec-16,-2024-%E2%80%90-16:00-UTC)
 * [Dec 02, 2024 - Eclipse SDV](https://github.com/elisa-tech/wg-systems/wiki/Dec-02,-2024-%E2%80%90-16:00-UTC-%E2%80%90-Meet-Eclipse-SDV)
 * [Nov 25, 2024](https://github.com/elisa-tech/wg-systems/wiki/Nov-25,-2024-%E2%80%90-16:00-UTC)
@@ -38,7 +45,7 @@ _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Templ
 * [Jan 22, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-22,-2024-%E2%80%90-16:00-UTC)
 * [Jan 15, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-15,-2024-%E2%80%90-16:00-UTC)
 * [Jan 08, 2024](https://github.com/elisa-tech/wg-systems/wiki/January-08,-2024-%E2%80%90-16:00-UTC)
-
+</details>
 <details>
 <summary>2023 and earlier minutes</summary>
 
