@@ -7,6 +7,7 @@ _[Template for new meetings](https://github.com/elisa-tech/wg-systems/wiki/Templ
 ### 2025 minutes
 
 
+* [May 12, 2025](https://github.com/elisa-tech/wg-systems/wiki/May-12,-2025-%E2%80%90-13:00-UTC)
 * [Apr 28, 2025](https://github.com/elisa-tech/wg-systems/wiki/Apr-28,-2025-%E2%80%90-13:00-UTC)
 * [Apr 22, 2025](https://github.com/elisa-tech/wg-systems/wiki/Apr-22,-2025-%E2%80%90-15:00-UTC)
 * [Apr 08, 2025](https://github.com/elisa-tech/wg-systems/wiki/Apr-08,-2025-%E2%80%90-15:00-UTC)
